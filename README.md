@@ -1,52 +1,44 @@
-# Tushar Sinsinbar
+# JUAN CORTEZ
 
-**Data Analyst | Python · SQL · Machine Learning**
+**Private data mercenary. Python, SQL and machine learning for hire.**
 
-## Professional Summary
+> No backstory. No affiliations. The work speaks.
 
-Computer Science undergraduate at Shoolini University (expected graduation: 2028) with experience delivering end-to-end analytics solutions, from data ingestion and SQL modelling to machine learning and reporting. Student Member of the Institute of Actuaries of India, having cleared the Actuarial Common Entrance Test (ACET).
+## ▸ Profile
 
-## Selected Projects
+I take messy data, hostile edge cases and vague objectives, and turn them into working systems.
 
-### [FinSight AI](https://github.com/Juan-Cortez-03/FinSight_AI)
-**Equity Analytics and Sentiment Intelligence Platform**
+## ▸ Completed Contracts
 
-- Engineered 15 SQL-based technical indicators for equities listed on the National Stock Exchange (NSE)
-- Designed a quantitative risk model (0–100) integrating technical signals with time-weighted news sentiment
-- Implemented LLM-based sentiment analysis, semantic search and automated watchlist alerting
+### [FINSIGHT](https://github.com/Juan-Cortez-03/FinSight_AI) · Market Intelligence
+- 15 SQL indicators tracking NSE equities
+- Risk scoring from 0 to 100, built on price action and news sentiment
+- LLM headline analysis and automated watchlist alerts
 
-**Technologies:** Python, FastAPI, PostgreSQL, Redis, ChromaDB, Groq, React, TypeScript
+`Python` `FastAPI` `PostgreSQL` `Redis` `ChromaDB` `Groq`
 
-### EcoVisionAR
-**Waste Detection and Geospatial Analytics System**
+### ECOVISION · Target Detection
+- YOLOv8 model trained on 500+ annotated images, ~85% accuracy
+- Every detection geotagged for zone-level analysis
 
-- Fine-tuned a YOLOv8 model on more than 500 annotated images, achieving approximately 85% accuracy across 5+ waste categories
-- Developed a geolocation pipeline that records detections in Firebase for zone-level analysis
+`YOLOv8` `OpenCV` `Firebase`
 
-**Technologies:** Python, YOLOv8, OpenCV, Firebase
+## ▸ Arsenal
 
-## Technical Expertise
-
-| Domain | Proficiencies |
+| Class | Loadout |
 |---|---|
-| Programming | Python, SQL, C++ |
-| Data Analysis | Pandas, NumPy, Exploratory Data Analysis, Statistical Modelling, Feature Engineering |
-| Visualization and Reporting | Power BI, Excel, Matplotlib, Seaborn |
-| Data Infrastructure | PostgreSQL, Redis, Firebase, ChromaDB, FastAPI, Git |
-| Machine Learning and AI | YOLOv8, OpenCV, LLM APIs, Retrieval-Augmented Generation |
+| Primary | Python, SQL |
+| Secondary | C++ |
+| Recon | Pandas, NumPy, Power BI, Excel |
+| Heavy | YOLOv8, LLM APIs, RAG |
+| Support | PostgreSQL, Redis, Firebase, FastAPI, Git |
 
-## Leadership
+## ▸ Service Record
 
-**President, AlgoZenith Technical Club**, Shoolini University
+- Top 3 of 100+ teams in a hackathon
+- Top 6 of 200+ teams in another
+- Commanded a 250+ member technical unit
 
-- Expanded membership to more than 250 students
-- Led more than 10 technical workshops and launched a peer mentoring initiative for junior students
+## ▸ Comms
 
-## Achievements
-
-- Top 3 among 100+ teams, HackJKLU v3.0
-- Top 6 among 200+ teams, GDG Noida Hackathon
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/tushar-sinsinbar) | [Email](mailto:chaudharytushar965@gmail.com)
+Open an issue on any repository.
