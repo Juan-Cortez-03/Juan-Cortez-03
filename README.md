@@ -1,11 +1,5 @@
-# Tushar Sinsinbar
-
-**Data Analyst | Python · SQL · Machine Learning**
-
-## Professional Summary
-
-Computer Science undergraduate at Shoolini University (expected graduation: 2028) with experience delivering end-to-end analytics solutions, from data ingestion and SQL modelling to machine learning and reporting. Student Member of the Institute of Actuaries of India, having cleared the Actuarial Common Entrance Test (ACET).
-
+##About me 
+I like working on cool stuff, always here to help 
 ## Selected Projects
 
 ### [FinSight AI](https://github.com/Juan-Cortez-03/FinSight_AI)
