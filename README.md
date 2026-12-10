@@ -1,44 +1,36 @@
-# JUAN CORTEZ
+⚔️ JUAN CORTEZ ⚔️
 
-**Private data mercenary. Python, SQL and machine learning for hire.**
+CLASS: Data Mercenary · FACTION: None · STATUS: 🟢 Open for contracts
 
-> No backstory. No affiliations. The work speaks.
+Show Image Show Image Show Image
 
-## ▸ Profile
+No backstory. No affiliations. The work speaks.
 
-I take messy data, hostile edge cases and vague objectives, and turn them into working systems.
+🎒 INVENTORY
+Slot	Equipped
+🗡️ Main weapon	Python
+🏹 Ranged	SQL
+🔪 Hidden blade	C++
+🦅 Eagle vision	Pandas, NumPy, Power BI, Excel
+💣 Heavy gear	YOLOv8, OpenCV, LLM APIs, RAG
+🛡️ Armour	PostgreSQL, Redis, Firebase, FastAPI, Git
+📜 QUEST LOG
+🏆 FINSIGHT · Main Quest · IN PROGRESS
 
-## ▸ Completed Contracts
+Hunt the signals hidden in the stock market.
 
-### [FINSIGHT](https://github.com/Juan-Cortez-03/FinSight_AI) · Market Intelligence
-- 15 SQL indicators tracking NSE equities
-- Risk scoring from 0 to 100, built on price action and news sentiment
-- LLM headline analysis and automated watchlist alerts
+15 SQL indicators tracking NSE equities
+0–100 risk score from price action and news sentiment
+Automated alerts when a watchlist turns hostile
+🎯 ECOVISION · Side Quest · COMPLETED
 
-`Python` `FastAPI` `PostgreSQL` `Redis` `ChromaDB` `Groq`
+Locate and tag waste in the wild.
 
-### ECOVISION · Target Detection
-- YOLOv8 model trained on 500+ annotated images, ~85% accuracy
-- Every detection geotagged for zone-level analysis
+YOLOv8 model trained on 500+ images, ~85% accuracy
+Every detection geotagged for zone-level analysis
+🏅 ACHIEVEMENTS UNLOCKED
+🥉 Podium Finish: Top 3 of 100+ teams in a hackathon
+⭐ Elite Contender: Top 6 of 200+ teams in a hackathon
+👑 Guild Master: Led a 250+ member technical club
 
-`YOLOv8` `OpenCV` `Firebase`
-
-## ▸ Arsenal
-
-| Class | Loadout |
-|---|---|
-| Primary | Python, SQL |
-| Secondary | C++ |
-| Recon | Pandas, NumPy, Power BI, Excel |
-| Heavy | YOLOv8, LLM APIs, RAG |
-| Support | PostgreSQL, Redis, Firebase, FastAPI, Git |
-
-## ▸ Service Record
-
-- Top 3 of 100+ teams in a hackathon
-- Top 6 of 200+ teams in another
-- Commanded a 250+ member technical unit
-
-## ▸ Comms
-
-Open an issue on any repository.
+📡 Got a contract? Open an issue on any repository.
