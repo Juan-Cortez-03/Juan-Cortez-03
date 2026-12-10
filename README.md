@@ -30,13 +30,6 @@ I like working on cool stuff, always here to help
 | Data Infrastructure | PostgreSQL, Redis, Firebase, ChromaDB, FastAPI, Git |
 | Machine Learning and AI | YOLOv8, OpenCV, LLM APIs, Retrieval-Augmented Generation |
 
-## Leadership
-
-**President, AlgoZenith Technical Club**, Shoolini University
-
-- Expanded membership to more than 250 students
-- Led more than 10 technical workshops and launched a peer mentoring initiative for junior students
-
 ## Achievements
 
 - Top 3 among 100+ teams, HackJKLU v3.0
