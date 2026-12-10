@@ -1,5 +1,6 @@
 ##About me 
 I like working on cool stuff, always here to help 
+
 ## Selected Projects
 
 ### [FinSight AI](https://github.com/Juan-Cortez-03/FinSight_AI)
